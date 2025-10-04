@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kənan MM — Rejissor & Aktyor</title>
+  <meta name="description" content="Kənan MM (Kənan Mahmudov) — azərbaycanlı rejissor, aktyor, ssenarist və şair.">
+  <style>
+    :root {
+      --overlay: rgba(0,0,0,0.6);
+      --text-light: #f5f5f5;
+      --text-muted: #a5a5a5;
+      --accent: #ffffff; /* ağ vurğu */
+      --bg-dark: #000;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--text-light);
+      background: var(--bg-dark);
+      line-height: 1.6;
+    }
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: rgba(0,0,0,0.5);
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      z-index: 100;
+    }
+    nav a {
+      color: var(--text-light);
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: var(--accent);
+    }
+    header.hero {
+      position: relative;
+      height: 100vh;
+      background: url('mm.jpg') center center / cover no-repeat;
+    }
+    header.hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left:0; right:0; bottom:0;
+      background: var(--overlay);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+    .hero-content h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5em;
+      letter-spacing: 1.2px;
+    }
+    .hero-content p.subtitle {
+      font-size: 1.2rem;
+      color: var(--text-muted);
+      margin-bottom: 1em;
+    }
+    .hero-content a.btn {
+      padding: 0.8em 1.8em;
+      background: var(--accent);
+      color: #000;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    section {
+      padding: 80px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+    .about .bio {
+      margin-bottom: 30px;
+    }
+    .about .two-col {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .about .two-col > div {
+      flex: 1;
+      min-width: 260px;
+    }
+    .filmo .film-list {
+      list-style: none;
+      padding: 0;
+    }
+    .filmo .film-list li {
+      margin-bottom: 12px;
+      font-size: 1.1rem;
+    }
+    .filmo .film-list li span.year {
+      color: var(--text-muted);
+      margin-left: 8px;
+    }
+    .showreel iframe {
+      width: 100%;
+      height: 450px;
+      border: none;
+      border-radius: 6px;
+    }
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+    .contact input, .contact textarea {
+      padding: 12px;
+      border: 1px solid #333;
+      border-radius: 4px;
+      background: #111;
+      color: var(--text-light);
+    }
+    .contact button {
+      padding: 12px;
+      background: var(--accent);
+      color: #000;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .contact .info {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      .hero-content h1 {
+        font-size: 2.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">Haqqında</a>
+    <a href="#filmo">Filmoqrafiya</a>
+    <a href="#showreel">Showreel</a>
+    <a href="#contact">Əlaqə</a>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <div>
+        <h1>Kənan MM</h1>
+        <p class="subtitle">Rejissor · Aktyor · Ssenarist · Şair</p>
+        <a href="#showreel" class="btn">Showreel-ə bax</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <h2>Haqqında</h2>
+    <div class="bio">
+      <p><strong>Kənan MM</strong> (tam adı **Kənan Mahmud oğlu Mahmudov**) 17 may 1976-cı ildə Naxçıvan, Azərbaycan SSR-də anadan olub. </p>
+      <p>O, azərbaycanlı rejissor, ssenarist, şair və aktyordur. Fəaliyyət illəri 2013-dən bu günə qədərdir.</p>
+      <p>1990-cı ildə “Koktel” jurnalı vasitəsilə Azərbaycan Dövlət Mədəniyyət və İncəsənət Universitetinə məktub göndərmişdir.  1993-cü ildə əsgərliyə gedib. </p>
+      <p>İlk aktyor rolu Rövşən İsax tərəfindən verilib. Rejissor kimi “Ləkə” serialı ilə fəaliyyətə başlayıb. </p>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>Ailəsi & Şəxsi həyat</h3>
+        <p>O, 25 avqust 2008-ci ildə müğənni <strong>Aygün Şükürova</strong> ilə evlənib. Onların <strong>Hüseyn, Fatimə, Zeynəb</strong> adlı üç övladı var.</p>
+      </div>
+      <div>
+        <h3>Digər fəaliyyətlər & hobbilər</h3>
+        <p>Kənan MM şair və yazıçı kimi də fəaliyyət göstərir. İdmanla maraqlanıb, taekvondo və kikboks ilə məşğul olub.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="filmo" class="filmo">
+    <h2>Filmoqrafiya</h2>
+    <ul class="film-list">
+      <li>Ay Brilliant <span class="year">(2015)</span></li>
+      <li>Dəmir Qazan <span class="year">(2017)</span></li>
+      <li>Dərvişin Qeydləri <span class="year">(2013)</span></li>
+      <li>Əlavə Təsir <span class="year">(2010)</span></li>
+      <li>Gecə Qonağı <span class="year">(2015)</span></li>
+      <li>Gecə Qonağı 2 <span class="year">(2017)</span></li>
+      <li>Qayıdış <span class="year">(2016)</span></li>
+      <li>Ləkə (serial) <span class="year">(2013)</span></li>
+      <li>Qayıdış (serial) <span class="year">(2020)</span></li>
+      <li>Savaşçı (türk serialı) <span class="year">(2018)</span></li>
+    </ul>
+  </section>
+
+  <section id="showreel" class="showreel">
+    <h2>Showreel</h2>
+    <!-- YouTube / Vimeo linkini buraya əlavə et -->
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Kənan MM Showreel" allowfullscreen></iframe>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Əlaqə</h2>
+    <form onsubmit="event.preventDefault(); window.location.href = 'mailto:kenan.mm@gmail.com?subject='+encodeURIComponent(this.subject.value)+'&body='+encodeURIComponent(this.message.value)">
+      <input type="text" name="name" placeholder="Adınız" required>
+      <input type="text" name="subject" placeholder="Mövzu" required>
+      <textarea name="message" rows="5" placeholder="Mesajınız" required></textarea>
+      <button type="submit">Göndər</button>
+    </form>
+    <div class="info">
+      <p>Email: <a href="mailto:kenan.mm@gmail.com">kenan.mm@gmail.com</a></p>
+      <p>Telefon: +994 50 000 00 00</p>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Kənan MM — Bütün hüquqlar qorunur.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelectorAll('nav a').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        document.querySelector(a.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+
+</body>
+</html>
